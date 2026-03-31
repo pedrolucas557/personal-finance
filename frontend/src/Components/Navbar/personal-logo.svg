@@ -1,0 +1,22 @@
+<svg width="220" height="80" viewBox="0 0 220 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Coin -->
+  <circle cx="40" cy="40" r="20" fill="#FACC15"/>
+  <text x="40" y="46" text-anchor="middle" font-size="18" fill="white" font-family="Arial" font-weight="bold">$</text>
+
+  <!-- Bars -->
+  <rect x="10" y="35" width="8" height="15" fill="#2563EB"/>
+  <rect x="20" y="30" width="8" height="20" fill="#2563EB"/>
+  <rect x="30" y="25" width="8" height="25" fill="#2563EB"/>
+
+  <!-- Arrow -->
+  <path d="M50 50 C60 40, 70 30, 90 20" stroke="#22C55E" stroke-width="4" fill="none"/>
+  <polygon points="90,20 85,25 95,25" fill="#22C55E"/>
+
+  <!-- Text -->
+  <text x="110" y="35" font-size="18" fill="#1E3A8A" font-family="Arial" font-weight="bold">
+    Personal
+  </text>
+  <text x="110" y="55" font-size="18" fill="#16A34A" font-family="Arial" font-weight="bold">
+    Finance
+  </text>
+</svg>
